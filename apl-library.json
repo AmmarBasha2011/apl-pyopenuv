@@ -1,0 +1,20 @@
+{
+  "name": "pyopenuv",
+  "package": "pyopenuv",
+  "version": "1.0.0",
+  "title": "مكتبة pyopenuv للغة APL",
+  "description": "مكتبة pyopenuv للغة APL. كلمات عربية للغة APL تلف حزمة pyopenuv.",
+  "entry": "pyopenuv_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyopenuv"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyopenuv"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyopenuv"
+}
